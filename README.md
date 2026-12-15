@@ -31,6 +31,7 @@ Medallion warehouse with Dagster and dbt, MLflow registry with a promotion gate,
 - **[Probabilistic robotics from scratch](https://github.com/martinbianchi0/probabilistic-robotics-from-scratch)** — Bayes filter, MCL, both EKF Jacobians, FastSLAM, six planners compared. **Per-stage provenance separating the course's scaffolding from my own code.**
 - **[Classical computer vision](https://github.com/martinbianchi0/Vision-Learning)** — three projects: segmentation and counting (Otsu, morphology, distance-transform splitting) · panoramas with **the homography written from scratch** (DLT via SVD + own RANSAC, not `cv2.findHomography`; OpenCV only detects and warps) · stereo 3D. Segmentation individual, panoramas in a pair.
 - **[ML from scratch](https://github.com/martinbianchi0/Machine-Learning)** — four individual assignments, **no scikit-learn because the assignment forbade it**: regression (linear, Ridge, Lasso), classification (logistic, LDA, random forest), **an MLP with backpropagation and ADAM validated against PyTorch**, unsupervised (K-means, GMM, DBSCAN, PCA) and a VAE.
+- **[Reinforcement learning from scratch](https://github.com/martinbianchi0/reinforcement-learning-from-scratch)** — REINFORCE with a learned baseline, tabular Q-learning and DQN in PyTorch, no RL libraries, **each validated first on probe environments with known values**. On MountainCar, **potential-based reward shaping** was the change that made DQN work, documented in an experiment log that keeps the failed attempts.
 - **[mlflow casero](https://github.com/martinbianchi0/mlflow-casero)** — a PostgreSQL schema enforcing ML reproducibility through constraints, not documentation.
 
 ---
@@ -39,6 +40,6 @@ Medallion warehouse with Dagster and dbt, MLflow registry with a promotion gate,
 
 **Core** — Python · PyTorch · NumPy / SciPy · pandas · scikit-learn · OpenCV · SQL / PostgreSQL · Docker · FastAPI · ROS 2 · Git · pytest · GitHub Actions
 
-**Also** — C · x86-64 & ARM assembly · Java · Haskell · LoRA / PEFT · ESPnet · Whisper · librosa · YOLO · ByteTrack · Open3D · MediaPipe · OCR · MLflow · Dagster · dbt · Spark · Neo4j · AWS · GCP · Prometheus / Grafana · Metabase · n8n
+**Also** — C · x86-64 & ARM assembly · Java · Haskell · LoRA / PEFT · ESPnet · Whisper · librosa · Gymnasium · ONNX · YOLO · ByteTrack · Open3D · MediaPipe · OCR · MLflow · Dagster · dbt · Spark · Neo4j · AWS · GCP · Prometheus / Grafana · Metabase · n8n
 
 📍 Buenos Aires, Argentina · [LinkedIn](https://www.linkedin.com/in/martin-bianchi0/) · bianchis.martin@gmail.com
