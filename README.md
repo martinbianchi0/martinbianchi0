@@ -12,6 +12,10 @@ End-to-end ML systems — dataset, model, evaluation, demo — across **computer
 No public lipreading corpus existed for this variant, so we built one: **~12,100 clips / ~19 h**, frozen splits, speaker-independent test. Fine-tuned 50M–288M-parameter VSR models (full FT vs LoRA), then a 13-cell LLM-rescoring grid with paired bootstrap and 95% CIs.
 **1-best LLM correction hurts in 9 of the 13 settings** — it "fixes" transcriptions that were already right. 5-best reranking helps **only on clean material** (**−2.81 WER, 95% CI [0.86, 4.77]**, n=150), no effect on YouTube. References are machine-generated, so the WER is an upper bound. Live demo.
 
+**[UdeSA-X](https://github.com/tds-gx-2s2026/udesa-x)** · *team of 4 · nine repos*
+An X-style social network for the university, built as a complete software product: mobile app, moderation web and microservices in **Java, TypeScript and Python** behind an API gateway, which we deployed to **Kubernetes on AWS** with CI/CD.
+The AI layer: **an assistant that answers from the network's posts and cites them**, with code checking that every cited post was actually retrieved; **a fact-checker that runs one sub-agent per claim** and quotes its sources verbatim, with evals against the real model for accuracy, invented quotes and prompt injection; and a "For you" recommendation feed built on embeddings. Course deployment on a shared cluster, no real users.
+
 **[VisionTrafficGuard](https://github.com/martinbianchi0/VisionTrafficGuard)** · *team of 3*
 Video-only traffic enforcement: YOLOv11 + ByteTrack, per-lane homography speed estimation, plate OCR. **0.77 km/h MAE** radar-calibrated (N=64) vs **3.60 km/h** self-calibrated off a 4.4 m reference (N=387) — accuracy vs deployability, quantified.
 
@@ -40,6 +44,6 @@ Medallion warehouse with Dagster and dbt, MLflow registry with a promotion gate,
 
 **Core** — Python · PyTorch · NumPy / SciPy · pandas · scikit-learn · OpenCV · SQL / PostgreSQL · Docker · FastAPI · ROS 2 · Git · pytest · GitHub Actions
 
-**Also** — C · x86-64 & ARM assembly · Java · Haskell · LoRA / PEFT · ESPnet · Whisper · librosa · Gymnasium · ONNX · YOLO · ByteTrack · Open3D · MediaPipe · OCR · MLflow · Dagster · dbt · Spark · Neo4j · AWS · GCP · Prometheus / Grafana · Metabase · n8n
+**Also** — C · x86-64 & ARM assembly · Java / Spring Boot · TypeScript / NestJS · React / React Native · Haskell · LoRA / PEFT · ESPnet · Whisper · librosa · Gymnasium · ONNX · YOLO · ByteTrack · Open3D · MediaPipe · OCR · MLflow · Dagster · dbt · Spark · MongoDB · Neo4j · AWS (EKS, S3, SQS, Bedrock) · GCP · Kubernetes · Prometheus / Grafana · OpenTelemetry · Langfuse · Metabase · n8n
 
 📍 Buenos Aires, Argentina · [LinkedIn](https://www.linkedin.com/in/martin-bianchi0/) · bianchis.martin@gmail.com
