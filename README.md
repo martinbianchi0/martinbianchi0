@@ -40,6 +40,7 @@ It maps the maze as it goes, works out where it is, plans a route and reaches a 
 
 ## Algorithms from scratch
 
+- **[Machine learning](https://github.com/martinbianchi0/Machine-Learning):** a neural network with backpropagation, random forest, clustering and PCA in NumPy, without scikit-learn.
 - **[Reinforcement learning](https://github.com/martinbianchi0/reinforcement-learning-from-scratch):** REINFORCE, Q-learning and DQN in PyTorch, without RL libraries.
 - **[Robotics](https://github.com/martinbianchi0/probabilistic-robotics-from-scratch):** particle filter, Kalman filter, SLAM and six route planners. I programmed them one by one before building the maze robot with my team.
 - **[Computer vision](https://github.com/martinbianchi0/Vision-Learning):** the homography and RANSAC that join photos into a panorama (with a teammate). The same repository has a 3D reconstruction from photos (team of 4).
